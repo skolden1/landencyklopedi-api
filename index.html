@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landencyklopedi API</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Landencyklopedi API uppgift</h1>
+
+      <div class="searchSection">
+        <form class="searchForm">
+          <label for="countryInput">Sök efter land</label>
+          <input type="text" class="searchInput" id="countryInput" />
+          <button type="submit">Sök</button>
+        </form>
+      </div>
+      <p class="loadingMsg"></p>
+      <p class="errorMsg"></p>
+
+      <div class="countryInfo hidden">
+        <img class="countryFlag" src="" alt="" />
+
+        <h2 class="countryName"></h2>
+
+        <p class="capital"></p>
+
+        <p class="population"></p>
+
+        <p class="region"></p>
+
+        <p class="language"></p>
+
+        <p class="currency"></p>
+      </div>
+      <div class="regionBtnContainer">
+        <button class="regionBtn" id="europe">Europa</button>
+        <button class="regionBtn" id="asia">Asien</button>
+        <button class="regionBtn" id="africa">Afrika</button>
+        <button class="regionBtn" id="americas">Amerika</button>
+        <button class="regionBtn" id="oceania">Oceanien</button>
+      </div>
+
+      <div class="regionCountries"></div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

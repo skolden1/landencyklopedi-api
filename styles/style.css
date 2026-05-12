@@ -1,0 +1,103 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  color: #222;
+  background-color: #e9eef5;
+  padding: 2rem;
+}
+
+h1{
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.searchSection{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.searchForm{
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.searchInput{
+  padding: 0.5rem;
+  width: 250px;
+  border: 1px solid #b8c2cc;
+}
+
+button{
+  padding: 0.5rem 1rem;
+  border: 1px solid #b8c2cc;
+  background-color: white;
+  cursor: pointer;
+}
+
+button:hover{
+  background-color: rgb(207, 203, 203);
+}
+
+.loadingMsg, .errorMsg{
+  text-align: center;
+  margin-top: 2rem;
+  color: red;
+}
+
+.countryInfo{
+  background-color: white;
+  border: 1px solid #d6dde5;
+  max-width: 700px;
+  margin: auto;
+  padding: 2rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.countryInfo img{
+  width: 100%;
+  max-width: 350px;
+  border: 1px solid #d6dde5;
+}
+
+.countryInfo p{
+  width: 100%;
+  text-align: left;
+}
+
+.hidden{
+  display: none;
+}
+
+.regionBtnContainer{
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+/* världsdelarna */
+
+.regionCountries{
+  max-width: 800px;
+  margin: 2rem auto;
+  background-color: white;
+  border: 1px solid lightgray;
+  padding: 1.5rem;
+}
+
+.regionCountries ul{
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.5rem;
+}
